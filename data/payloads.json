@@ -1,0 +1,22 @@
+[
+  {
+    "username": "Carlos",
+    "age": 28,
+    "email": "carlos@example.com",
+    "active": true
+  },
+
+  {
+    "username": "",
+    "age": "not a number",
+    "email": "brokenemail.com",
+    "active": "yes"
+  },
+
+  {
+    "username": "   ",
+    "age": 0,
+    "email": "@",
+    "active": false
+  }
+]
